@@ -1,55 +1,143 @@
-import { Ticket } from "../componentes/Ticket"
-
-const salas = [
-  { nombre: "Básquet 3x3", jugadores: 3, emoji: "🏀", juego: "Básquet (Español)", codigo: "BSK3", color: "amber", giro: "-rotate-1" },
-  { nombre: "Triples locos", jugadores: 5, emoji: "🏀", juego: "Básquet (English)", codigo: "TRPL", color: "amber", giro: "rotate-1" },
-]
-
-export function JuegoBasquet(props){
-    const {irA, abrirModal} = props
+export function JuegoBasquet(){
     return(
-        <>
+        <div id="juego-basquet" className="relative isolate flex min-h-screen flex-col bg-slate-50 font-sans text-slate-900 antialiased">
+            <div className="pointer-events-none absolute inset-0 overflow-hidden">
+              <div className="absolute -left-40 -top-40 h-[32rem] w-[32rem] rounded-full bg-violet-300/30 blur-3xl"></div>
+              <div className="absolute -right-40 top-40 h-[28rem] w-[28rem] rounded-full bg-fuchsia-300/25 blur-3xl"></div>
+              <div className="absolute inset-0 bg-[linear-gradient(to_right,rgba(15,23,42,0.06)_1px,transparent_1px),linear-gradient(to_bottom,rgba(15,23,42,0.06)_1px,transparent_1px)] bg-[size:48px_48px] [mask-image:linear-gradient(to_bottom,black,transparent_70%)]"></div>
+            </div>
+            <header className="relative z-40 border-b border-slate-200 bg-white/80 backdrop-blur-xl">
+              <div className="relative mx-auto flex h-16 max-w-7xl items-center justify-between px-6 lg:px-10">
+                <a href="#perfil" className="flex items-center gap-3 rounded-xl py-1.5 pl-1.5 pr-3 transition hover:bg-slate-50">
+                  <span className="grid h-9 w-9 place-items-center rounded-xl bg-gradient-to-br from-amber-300 to-rose-500 text-xs font-bold text-slate-950">SA</span>
+                  <span className="hidden text-sm font-semibold sm:block">Sergio</span>
+                </a>
+                <a href="#inicio" className="absolute left-1/2 flex -translate-x-1/2 items-center gap-2.5">
+                  <span className="relative mt-1.5 block h-9 w-10 shrink-0">
+                      <span className="absolute -top-1.5 left-1/2 h-2 w-0.5 -translate-x-1/2 rounded-full bg-violet-300"></span>
+                      <span className="absolute -top-2.5 left-1/2 h-1.5 w-1.5 -translate-x-1/2 rounded-full bg-amber-300"></span>
+                      <span className="absolute inset-0 rounded-[48%_48%_42%_42%] bg-gradient-to-br from-violet-400 via-violet-500 to-fuchsia-500 shadow-lg shadow-fuchsia-500/30"></span>
+                      <span className="absolute inset-x-0 top-2.5 flex justify-center gap-1">
+                        <span className="grid h-3.5 w-3 place-items-center rounded-full bg-white"><span className="h-1.5 w-1.5 translate-y-px rounded-full bg-slate-900"></span></span>
+                        <span className="grid h-3.5 w-3 place-items-center rounded-full bg-white"><span className="h-1.5 w-1.5 translate-y-px rounded-full bg-slate-900"></span></span>
+                      </span>
+                      <span className="absolute left-1/2 top-[1.5rem] h-1 w-2.5 -translate-x-1/2 rounded-b-full bg-slate-900"></span>
+                    </span>
+                  <span className="hidden text-xl font-black sm:inline tracking-tight">Flow<span className="text-fuchsia-500">.</span></span>
+                </a>
+                <div className="flex items-center gap-1">
+                  <a href="#amigos" className="grid h-10 w-10 place-items-center rounded-xl text-slate-600 transition hover:bg-slate-50 hover:text-slate-900" aria-label="Amigos">
+                    <svg className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2"><path strokeLinecap="round" strokeLinejoin="round" d="M15 19.1a9.4 9.4 0 0 0 2.6.4 9.3 9.3 0 0 0 4.1-1 4.1 4.1 0 0 0-7.5-2.5M15 19.1v0a12.3 12.3 0 0 1-6.4 1.6c-2.3 0-4.5-.6-6.4-1.7v-.1a6.4 6.4 0 0 1 12.8 0v.2ZM12 6.4a3.4 3.4 0 1 1-6.8 0 3.4 3.4 0 0 1 6.8 0Zm8.3 2.2a2.6 2.6 0 1 1-5.3 0 2.6 2.6 0 0 1 5.3 0Z" /></svg>
+                  </a>
+                  <a href="#notificaciones" className="relative grid h-10 w-10 place-items-center rounded-xl text-slate-600 transition hover:bg-slate-50 hover:text-slate-900" aria-label="Notificaciones">
+                    <svg className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2"><path strokeLinecap="round" strokeLinejoin="round" d="M14.9 17.1a24 24 0 0 0 5.4-1.3A8.97 8.97 0 0 1 18 9.75V9a6 6 0 0 0-12 0v.75a8.97 8.97 0 0 1-2.3 6.02c1.7.6 3.5 1.1 5.4 1.3m5.8 0a24.3 24.3 0 0 1-5.8 0m5.8 0a3 3 0 1 1-5.8 0" /></svg>
+                    <span className="absolute right-2 top-2 h-2.5 w-2.5 rounded-full bg-fuchsia-500 ring-2 ring-white"></span>
+                  </a>
+                  <a href="#ajustes" className="grid h-10 w-10 place-items-center rounded-xl text-slate-600 transition hover:bg-slate-50 hover:text-slate-900" aria-label="Ajustes">
+                    <svg className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2"><path strokeLinecap="round" strokeLinejoin="round" d="M10.3 4.3c.4-1.8 3-1.8 3.4 0a1.7 1.7 0 0 0 2.6 1.1c1.5-.9 3.3.8 2.4 2.4a1.7 1.7 0 0 0 1 2.5c1.8.5 1.8 3 0 3.5a1.7 1.7 0 0 0-1 2.5c.9 1.6-.9 3.3-2.4 2.4a1.7 1.7 0 0 0-2.6 1c-.4 1.9-3 1.9-3.4 0a1.7 1.7 0 0 0-2.6-1c-1.5.9-3.3-.8-2.4-2.4a1.7 1.7 0 0 0-1-2.5c-1.8-.5-1.8-3 0-3.5a1.7 1.7 0 0 0 1-2.5c-.9-1.6.9-3.3 2.4-2.4a1.7 1.7 0 0 0 2.6-1Z" /><path strokeLinecap="round" strokeLinejoin="round" d="M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" /></svg>
+                  </a>
+                </div>
+              </div>
+            </header>
             <main className="relative mx-auto w-full max-w-7xl px-6 py-12 lg:px-10">
-                <a onClick={() => irA("inicio")} className="cursor-pointer inline-flex items-center gap-2 text-sm text-slate-500 transition hover:text-slate-900">← Volver al inicio</a>
-
-                <section className="mt-6 grid items-center gap-8 overflow-hidden rounded-3xl border border-slate-200 bg-white p-8 md:grid-cols-[auto_1fr] lg:p-10">
-                  <div className="grid h-36 w-36 place-items-center rounded-[2rem] bg-gradient-to-br from-amber-300 to-orange-600 text-7xl shadow-2xl ring-8 ring-white/5">🏀</div>
-                  <div>
-                    <p className="text-xs font-semibold uppercase tracking-[0.2em] text-slate-500">Juego</p>
-                    <h1 className="mt-2 text-5xl font-black tracking-tight">Básquet</h1>
-                    <p className="mt-3 max-w-2xl text-slate-500">Encesta antes que nadie. Calcula la fuerza del tiro y suma puntos con triples imposibles.</p>
-                    <div className="mt-5 flex flex-wrap gap-2 text-xs">
-                      <span className="rounded-full bg-white px-3 py-1.5">👥 2–8 jugadores</span>
-                      <span className="rounded-full bg-white px-3 py-1.5">⏱️ 1 min</span>
-                      <span className="rounded-full bg-white px-3 py-1.5">🟢 2 salas abiertas</span>
+              <a href="#inicio" className="inline-flex items-center gap-2 text-sm text-slate-500 transition hover:text-slate-900">← Volver al inicio</a>
+              <section className="mt-6 grid items-center gap-8 overflow-hidden rounded-3xl border border-slate-200 bg-white p-8 md:grid-cols-[auto_1fr] lg:p-10">
+                <div className="grid h-36 w-36 place-items-center rounded-[2rem] bg-gradient-to-br from-amber-300 to-orange-600 text-7xl shadow-2xl ring-8 ring-white/5">🏀</div>
+                <div>
+                  <p className="text-xs font-semibold uppercase tracking-[0.2em] text-slate-500">Juego</p>
+                  <h1 className="mt-2 text-5xl font-black tracking-tight">Básquet</h1>
+                  <p className="mt-3 max-w-2xl text-slate-500">Encesta antes que nadie. Calcula la fuerza del tiro y suma puntos con triples imposibles.</p>
+                  <div className="mt-5 flex flex-wrap gap-2 text-xs">
+                    <span className="rounded-full bg-white px-3 py-1.5">👥 2–8 jugadores</span>
+                    <span className="rounded-full bg-white px-3 py-1.5">⏱️ 1 min</span>
+                    <span className="rounded-full bg-white px-3 py-1.5">🟢 2 salas abiertas</span>
+                  </div>
+                  <div className="mt-6 flex flex-wrap gap-3">
+                    <a href="#crear-sala" className="rounded-2xl bg-gradient-to-r from-violet-600 to-fuchsia-600 px-8 py-4 font-bold shadow-xl shadow-violet-600/40 ring-1 ring-white/20 transition hover:scale-105 text-white">Crear sala de Básquet</a>
+                    <a href="#buscar" className="rounded-2xl border border-slate-200 bg-white px-6 py-4 text-sm font-semibold transition hover:bg-slate-100">Buscar partida</a>
+                  </div>
+                </div>
+              </section>
+              <div className="mt-10 grid gap-8 lg:grid-cols-[320px_1fr]">
+                <section className="rounded-3xl border border-slate-200 bg-white p-6 backdrop-blur h-fit">
+                  <h2 className="text-xs font-semibold uppercase tracking-[0.2em] text-slate-500">Cómo se juega</h2>
+                  <ul className="mt-5 space-y-3 text-sm text-slate-700"><li className="flex items-start gap-3"><span className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-fuchsia-100 text-[10px] text-violet-600">✓</span>Todos contra todos o por parejas</li><li className="flex items-start gap-3"><span className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-fuchsia-100 text-[10px] text-violet-600">✓</span>Rondas de 60 segundos</li><li className="flex items-start gap-3"><span className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-fuchsia-100 text-[10px] text-violet-600">✓</span>Mantén pulsado para cargar el tiro</li><li className="flex items-start gap-3"><span className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-fuchsia-100 text-[10px] text-violet-600">✓</span>Los triples valen doble</li></ul>
+                </section>
+                <section>
+                  <h2 className="text-xs font-semibold uppercase tracking-[0.2em] text-slate-500">Salas abiertas de Básquet</h2>
+                  <div className="mt-5 grid gap-x-6 gap-y-5 md:grid-cols-2">
+                  <a href="#sala" className="group relative flex -rotate-1 border border-amber-300 bg-amber-200 text-slate-800 shadow-lg shadow-slate-900/10 transition duration-200 hover:z-10 hover:rotate-0 hover:scale-[1.03]">
+                    <div className="flex-1 p-2">
+                      <div className="h-full rounded-md border-2 border-dashed border-amber-400/60 px-4 py-3">
+                        <div className="flex items-center gap-2">
+                          <h3 className="truncate text-lg font-bold">Básquet 3x3</h3>
+                          <span className="grid h-6 min-w-6 shrink-0 place-items-center rounded-full bg-amber-300 px-2 text-xs font-bold">3</span>
+                        </div>
+                        <p className="mt-1 flex items-center gap-2 text-sm text-slate-700"><span>🏀</span>Básquet (Español)</p>
+                      </div>
                     </div>
-                    <div className="mt-6 flex flex-wrap gap-3">
-                      <a onClick={() => irA("crear-sala")} className="cursor-pointer rounded-2xl bg-gradient-to-r from-violet-600 to-fuchsia-600 px-8 py-4 font-bold shadow-xl shadow-violet-600/40 ring-1 ring-white/20 transition hover:scale-105 text-white">Crear sala de Básquet</a>
-                      <a onClick={() => irA("buscar")} className="cursor-pointer rounded-2xl border border-slate-200 bg-white px-6 py-4 text-sm font-semibold transition hover:bg-slate-100">Buscar partida</a>
+                    <div className="relative flex w-14 shrink-0 items-center justify-center border-l-2 border-dashed border-amber-400/60 bg-amber-300/60">
+                      <span className="rotate-180 font-mono text-lg font-black tracking-widest text-amber-900/40 [writing-mode:vertical-rl]">BSK3</span>
                     </div>
+                    <span className="absolute -right-px top-1/2 h-9 w-[1.125rem] -translate-y-1/2 rounded-l-full border border-r-0 border-amber-300 bg-slate-50"></span>
+                  </a>
+                  <a href="#sala" className="group relative flex rotate-1 border border-amber-300 bg-amber-200 text-slate-800 shadow-lg shadow-slate-900/10 transition duration-200 hover:z-10 hover:rotate-0 hover:scale-[1.03]">
+                    <div className="flex-1 p-2">
+                      <div className="h-full rounded-md border-2 border-dashed border-amber-400/60 px-4 py-3">
+                        <div className="flex items-center gap-2">
+                          <h3 className="truncate text-lg font-bold">Triples locos</h3>
+                          <span className="grid h-6 min-w-6 shrink-0 place-items-center rounded-full bg-amber-300 px-2 text-xs font-bold">5</span>
+                        </div>
+                        <p className="mt-1 flex items-center gap-2 text-sm text-slate-700"><span>🏀</span>Básquet (English)</p>
+                      </div>
+                    </div>
+                    <div className="relative flex w-14 shrink-0 items-center justify-center border-l-2 border-dashed border-amber-400/60 bg-amber-300/60">
+                      <span className="rotate-180 font-mono text-lg font-black tracking-widest text-amber-900/40 [writing-mode:vertical-rl]">TRPL</span>
+                    </div>
+                    <span className="absolute -right-px top-1/2 h-9 w-[1.125rem] -translate-y-1/2 rounded-l-full border border-r-0 border-amber-300 bg-slate-50"></span>
+                  </a>
                   </div>
                 </section>
-
-                <div className="mt-10 grid gap-8 lg:grid-cols-[320px_1fr]">
-                  <section className="rounded-3xl border border-slate-200 bg-white p-6 backdrop-blur h-fit">
-                    <h2 className="text-xs font-semibold uppercase tracking-[0.2em] text-slate-500">Cómo se juega</h2>
-                    <ul className="mt-5 space-y-3 text-sm text-slate-700"><li className="flex items-start gap-3"><span className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-fuchsia-100 text-[10px] text-violet-600">✓</span>Todos contra todos o por parejas</li><li className="flex items-start gap-3"><span className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-fuchsia-100 text-[10px] text-violet-600">✓</span>Rondas de 60 segundos</li><li className="flex items-start gap-3"><span className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-fuchsia-100 text-[10px] text-violet-600">✓</span>Mantén pulsado para cargar el tiro</li><li className="flex items-start gap-3"><span className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-fuchsia-100 text-[10px] text-violet-600">✓</span>Los triples valen doble</li></ul>
-                  </section>
-                  <section>
-                    <h2 className="text-xs font-semibold uppercase tracking-[0.2em] text-slate-500">Salas abiertas de Básquet</h2>
-                    <div className="mt-5 grid gap-x-6 gap-y-5 md:grid-cols-2">
-                    {salas.map((s) => (
-                      <Ticket key={s.codigo} {...s} irA={irA} abrirModal={abrirModal} />
-                    ))}
-            </div>
-                  </section>
+              </div>
+              <div className="mt-12">
+                <h2 className="text-xs font-semibold uppercase tracking-[0.2em] text-slate-500">Otros juegos</h2>
+                <div className="mt-4 flex flex-wrap gap-2"><a href="#juego-futbol" className="flex items-center gap-2 rounded-full border border-slate-200 bg-white px-4 py-2 text-sm text-slate-600 transition hover:bg-slate-100"><span>⚽</span>Fútbol</a><a href="#juego-trivia" className="flex items-center gap-2 rounded-full border border-slate-200 bg-white px-4 py-2 text-sm text-slate-600 transition hover:bg-slate-100"><span>🧠</span>Trivia</a><a href="#juego-enigmas" className="flex items-center gap-2 rounded-full border border-slate-200 bg-white px-4 py-2 text-sm text-slate-600 transition hover:bg-slate-100"><span>🧩</span>Enigmas</a></div>
+              </div>
+            </main>
+            <footer className="relative mt-auto border-t border-slate-200 bg-white">
+              <div className="mx-auto grid max-w-7xl gap-10 px-6 py-12 md:grid-cols-[1fr_auto] lg:px-10">
+                <div>
+                  <a href="#inicio" className="inline-flex items-center gap-2.5">
+                    <span className="relative mt-1.5 block h-9 w-10 shrink-0">
+                      <span className="absolute -top-1.5 left-1/2 h-2 w-0.5 -translate-x-1/2 rounded-full bg-violet-300"></span>
+                      <span className="absolute -top-2.5 left-1/2 h-1.5 w-1.5 -translate-x-1/2 rounded-full bg-amber-300"></span>
+                      <span className="absolute inset-0 rounded-[48%_48%_42%_42%] bg-gradient-to-br from-violet-400 via-violet-500 to-fuchsia-500 shadow-lg shadow-fuchsia-500/30"></span>
+                      <span className="absolute inset-x-0 top-2.5 flex justify-center gap-1">
+                        <span className="grid h-3.5 w-3 place-items-center rounded-full bg-white"><span className="h-1.5 w-1.5 translate-y-px rounded-full bg-slate-900"></span></span>
+                        <span className="grid h-3.5 w-3 place-items-center rounded-full bg-white"><span className="h-1.5 w-1.5 translate-y-px rounded-full bg-slate-900"></span></span>
+                      </span>
+                      <span className="absolute left-1/2 top-[1.5rem] h-1 w-2.5 -translate-x-1/2 rounded-b-full bg-slate-900"></span>
+                    </span>
+                    <span className="text-xl font-black tracking-tight">Flow<span className="text-fuchsia-500">.</span></span>
+                  </a>
+                  <form className="mt-6 flex max-w-md items-center gap-2 rounded-full border border-slate-200 bg-white p-1.5 pl-5 focus-within:border-violet-500 focus-within:ring-4 focus-within:ring-violet-100">
+                    <svg className="h-4 w-4 shrink-0 text-slate-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2"><path strokeLinecap="round" strokeLinejoin="round" d="m21 21-5.2-5.2M10.5 18a7.5 7.5 0 1 0 0-15 7.5 7.5 0 0 0 0 15Z" /></svg>
+                    <input type="text" placeholder="Buscar sala por nombre o código…" className="w-full bg-transparent text-sm text-slate-900 placeholder-slate-400 focus:outline-none" />
+                    <button type="submit" className="shrink-0 whitespace-nowrap rounded-full bg-violet-600 px-4 py-2 text-xs font-bold text-white transition hover:bg-violet-500">Buscar sala</button>
+                  </form>
+                  <p className="mt-6 text-sm text-slate-400">Hecho por <span className="text-slate-600">Sergio</span> · <span className="text-slate-600">Didac</span> · <span className="text-slate-600">Víctor</span> · <a href="#indice" className="text-violet-600 hover:underline">Mapa del prototipo</a></p>
                 </div>
-
-                <div className="mt-12">
-                  <h2 className="text-xs font-semibold uppercase tracking-[0.2em] text-slate-500">Otros juegos</h2>
-                  <div className="mt-4 flex flex-wrap gap-2"><a onClick={() => irA("juego-futbol")} className="cursor-pointer flex items-center gap-2 rounded-full border border-slate-200 bg-white px-4 py-2 text-sm text-slate-600 transition hover:bg-slate-100"><span>⚽</span>Fútbol</a><a onClick={() => irA("juego-trivia")} className="cursor-pointer flex items-center gap-2 rounded-full border border-slate-200 bg-white px-4 py-2 text-sm text-slate-600 transition hover:bg-slate-100"><span>🧠</span>Trivia</a><a onClick={() => irA("juego-enigmas")} className="cursor-pointer flex items-center gap-2 rounded-full border border-slate-200 bg-white px-4 py-2 text-sm text-slate-600 transition hover:bg-slate-100"><span>🧩</span>Enigmas</a></div>
+                <div>
+                  <h4 className="text-xs font-semibold uppercase tracking-[0.2em] text-slate-400">Juegos</h4>
+                  <ul className="mt-4 space-y-2.5 text-sm">
+                    <li><a href="#juego-futbol" className="flex items-center gap-2 text-slate-600 transition hover:text-slate-900"><span>⚽</span>Fútbol</a></li>
+                    <li><a href="#juego-basquet" className="flex items-center gap-2 text-slate-600 transition hover:text-slate-900"><span>🏀</span>Básquet</a></li>
+                    <li><a href="#juego-trivia" className="flex items-center gap-2 text-slate-600 transition hover:text-slate-900"><span>🧠</span>Trivia</a></li>
+                    <li><a href="#juego-enigmas" className="flex items-center gap-2 text-slate-600 transition hover:text-slate-900"><span>🧩</span>Enigmas</a></li>
+                  </ul>
                 </div>
-              </main>
-        </>
+              </div>
+            </footer>
+        </div>
     )
 }

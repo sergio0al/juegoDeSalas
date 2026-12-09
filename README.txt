@@ -2,7 +2,7 @@ como arrancarlo
 npm install
 npm run dev
 
-paginas en src/paginas, componentes en src/componentes, el html viejo en html
+cada pagina es un componente en src/paginas y app las muestra todas, el html viejo en html
 
 absolute: posición absoluta
 aspect-[16/10]: proporción fija
