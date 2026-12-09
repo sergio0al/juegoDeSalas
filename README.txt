@@ -25,6 +25,7 @@ flex-1: ocupa espacio libre
 flex-col: hijos en columna
 flex-col-reverse: columna invertida
 flex-row: hijos en fila
+flex-row-reverse: fila invertida
 flex-wrap: salto de línea
 gap-3: separación entre hijos
 gap-x-6: separación horizontal
@@ -66,13 +67,13 @@ font-mono: letra monoespaciada
 font-sans: letra sin serifa
 font-semibold: semi negrita
 leading-tight: interlineado junto
-placeholder-white/30: color placeholder
+placeholder-slate-400: color placeholder
 tabular-nums: números iguales
 text-center: texto centrado
 text-left: texto izquierda
 text-right: texto derecha
 text-sm: tamaño letra
-text-white/60: color texto
+text-slate-500: color texto
 tracking-[0.2em]: separación letras
 tracking-tight: letras juntas
 tracking-wider: letras separadas
@@ -81,12 +82,12 @@ truncate: corta con puntos
 underline: subrayado
 uppercase: mayúsculas
 whitespace-nowrap: sin saltos
-bg-[linear-gradient(to_right,rgba(255,255,255,0.04)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.04)_1px,transparent_1px)]: fondo cuadriculado
+bg-[linear-gradient(to_right,rgba(15,23,42,0.06)_1px,transparent_1px),linear-gradient(to_bottom,rgba(15,23,42,0.06)_1px,transparent_1px)]: fondo cuadriculado
 bg-[size:48px_48px]: tamaño fondo
 bg-clip-text: degradado en texto
 bg-gradient-to-br: degradado diagonal
 bg-gradient-to-r: degradado horizontal
-bg-white/10: color fondo
+bg-slate-100: color fondo
 from-sky-300: color inicial
 to-red-500: color final
 via-violet-500: color intermedio
@@ -96,10 +97,10 @@ border-dashed: borde discontinuo
 border-l-2: borde izquierdo
 border-r-0: sin borde derecho
 border-t: borde arriba
-border-white/10: color borde
+border-slate-200: color borde
 ring-1: contorno exterior
 ring-offset-4: separación contorno
-ring-offset-slate-900: color separación
+ring-offset-white: color separación
 ring-white: color contorno
 rounded-b-full: redondo abajo
 rounded-l-full: redondo izquierda
@@ -109,7 +110,7 @@ backdrop-blur: desenfoca detrás
 blur-sm: desenfoque
 drop-shadow-lg: sombra contorno
 opacity-60: opacidad
-shadow-black/30: color sombra
+shadow-slate-900/10: color sombra
 shadow-lg: sombra grande
 rotate-1: gira
 scale-105: agranda

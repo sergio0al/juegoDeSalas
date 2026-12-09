@@ -6,18 +6,18 @@
   <title>Flow · Recuperar contraseña</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body class="flex min-h-screen flex-col bg-slate-950 font-sans text-white antialiased">
+<body class="flex min-h-screen flex-col bg-slate-50 font-sans text-slate-900 antialiased">
 
   <!-- Fondo decorativo -->
   <div class="pointer-events-none fixed inset-0 overflow-hidden">
-    <div class="absolute -left-40 -top-40 h-[32rem] w-[32rem] rounded-full bg-violet-700/25 blur-3xl"></div>
-    <div class="absolute -right-40 top-40 h-[28rem] w-[28rem] rounded-full bg-fuchsia-600/15 blur-3xl"></div>
-    <div class="absolute inset-0 bg-[linear-gradient(to_right,rgba(255,255,255,0.04)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.04)_1px,transparent_1px)] bg-[size:48px_48px] [mask-image:linear-gradient(to_bottom,black,transparent_70%)]"></div>
+    <div class="absolute -left-40 -top-40 h-[32rem] w-[32rem] rounded-full bg-violet-300/30 blur-3xl"></div>
+    <div class="absolute -right-40 top-40 h-[28rem] w-[28rem] rounded-full bg-fuchsia-300/25 blur-3xl"></div>
+    <div class="absolute inset-0 bg-[linear-gradient(to_right,rgba(15,23,42,0.06)_1px,transparent_1px),linear-gradient(to_bottom,rgba(15,23,42,0.06)_1px,transparent_1px)] bg-[size:48px_48px] [mask-image:linear-gradient(to_bottom,black,transparent_70%)]"></div>
   </div>
 
-  <main class="relative flex min-h-screen flex-col-reverse lg:flex-row">
+  <main class="relative flex min-h-screen flex-col-reverse lg:flex-row-reverse">
     <!-- Formulario -->
-    <section class="flex flex-1 items-center justify-center px-6 py-14 lg:px-16">
+    <section class="flex flex-1 items-center justify-center bg-white px-6 py-14 lg:px-16">
       <div class="w-full max-w-sm">
         <a href="inicio.html" class="inline-flex items-center gap-2.5"><span class="relative mt-1.5 block h-9 w-10 shrink-0">
             <span class="absolute -top-1.5 left-1/2 h-2 w-0.5 -translate-x-1/2 rounded-full bg-violet-300"></span>
@@ -28,24 +28,24 @@
               <span class="grid h-3.5 w-3 place-items-center rounded-full bg-white"><span class="h-1.5 w-1.5 translate-y-px rounded-full bg-slate-900"></span></span>
             </span>
             <span class="absolute left-1/2 top-[1.5rem] h-1 w-2.5 -translate-x-1/2 rounded-b-full bg-slate-900"></span>
-          </span><span class="text-xl font-black tracking-tight">Flow<span class="text-fuchsia-400">.</span></span></a>
+          </span><span class="text-xl font-black tracking-tight">Flow<span class="text-fuchsia-500">.</span></span></a>
         <h1 class="mt-8 text-3xl font-black tracking-tight">Recupera tu contraseña</h1>
-        <p class="mt-2 text-sm text-white/50">Escribe tu correo y te enviaremos un enlace para crear una nueva.</p>
+        <p class="mt-2 text-sm text-slate-500">Escribe tu correo y te enviaremos un enlace para crear una nueva.</p>
         <form action="#enviado" class="mt-8 space-y-5">
         <div>
           <div class="mb-1.5 flex items-center justify-between">
-            <label for="rec-correo" class="block text-sm font-medium text-white/80">Correo electrónico</label>
+            <label for="rec-correo" class="block text-sm font-medium text-slate-700">Correo electrónico</label>
           </div>
-          <input id="rec-correo" type="email" placeholder="tu@correo.com" class="w-full rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-sm text-white placeholder-white/30 transition focus:border-fuchsia-400/60 focus:bg-white/10 focus:outline-none focus:ring-4 focus:ring-fuchsia-500/10" />
+          <input id="rec-correo" type="email" placeholder="tu@correo.com" class="w-full rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm text-slate-900 placeholder-slate-400 transition focus:border-violet-500 focus:bg-white focus:outline-none focus:ring-4 focus:ring-violet-100" />
         </div>
-          <button type="submit" class="w-full rounded-xl bg-gradient-to-r from-violet-600 to-fuchsia-600 px-4 py-3.5 text-sm font-bold shadow-lg shadow-violet-600/30 transition hover:from-violet-500 hover:to-fuchsia-500">Enviar enlace</button>
+          <button type="submit" class="w-full rounded-xl bg-gradient-to-r from-violet-600 to-fuchsia-600 px-4 py-3.5 text-sm font-bold shadow-lg shadow-violet-600/30 transition hover:from-violet-500 hover:to-fuchsia-500 text-white">Enviar enlace</button>
         </form>
-        <p class="mt-8 text-center text-sm text-white/50"><a href="login.html" class="font-semibold text-fuchsia-300 hover:underline">← Volver a iniciar sesión</a></p>
+        <p class="mt-8 text-center text-sm text-slate-500"><a href="login.html" class="font-semibold text-violet-600 hover:underline">← Volver a iniciar sesión</a></p>
       </div>
     </section>
 
     <!-- Panel de marca -->
-    <section class="relative flex flex-col items-center justify-center overflow-hidden bg-gradient-to-br from-indigo-950 via-violet-900 to-fuchsia-800 px-6 py-14 text-center lg:flex-1">
+    <section class="relative flex flex-col items-center justify-center overflow-hidden bg-gradient-to-br from-indigo-950 via-violet-900 to-fuchsia-800 px-6 py-14 text-center lg:flex-1 text-white">
       <div class="pointer-events-none absolute -right-24 -top-24 h-96 w-96 rounded-full bg-fuchsia-500/30 blur-3xl"></div>
       <div class="pointer-events-none absolute -bottom-32 -left-20 h-96 w-96 rounded-full bg-indigo-500/30 blur-3xl"></div>
       <div class="pointer-events-none absolute inset-0 bg-[linear-gradient(to_right,rgba(255,255,255,0.05)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.05)_1px,transparent_1px)] bg-[size:48px_48px]"></div>
@@ -92,13 +92,13 @@
   </main>
 
   <!-- Pop-up correo enviado -->
-  <div id="enviado" class="group invisible fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-6 opacity-0 backdrop-blur-sm transition duration-200 target:visible target:opacity-100 ">
+  <div id="enviado" class="group invisible fixed inset-0 z-50 flex items-center justify-center bg-slate-900/40 p-6 opacity-0 backdrop-blur-sm transition duration-200 target:visible target:opacity-100">
     <a href="#_" class="absolute inset-0 cursor-default" aria-label="Cerrar"></a>
-    <div class="relative w-full max-w-sm scale-95 rounded-3xl border border-white/10 bg-slate-900 p-8 text-center shadow-2xl shadow-black/60 transition duration-200 group-target:scale-100">
-      <div class="mx-auto grid h-14 w-14 place-items-center rounded-2xl bg-emerald-500/15 text-2xl ring-1 ring-emerald-400/30">📬</div>
+    <div class="relative w-full max-w-sm scale-95 rounded-3xl border border-slate-200 bg-white p-8 text-center shadow-2xl shadow-slate-900/15 transition duration-200 group-target:scale-100">
+      <div class="mx-auto grid h-14 w-14 place-items-center rounded-2xl bg-emerald-100 text-2xl ring-1 ring-emerald-200">📬</div>
       <h3 class="mt-5 text-xl font-bold">¡Revisa tu correo!</h3>
-      <p class="mt-2 text-sm text-white/60">Si existe una cuenta con ese correo, te hemos enviado un enlace para cambiar la contraseña.</p>
-      <a href="login.html" class="mt-7 block rounded-xl bg-white px-4 py-3 text-sm font-bold text-slate-900 transition hover:bg-fuchsia-100">Volver a iniciar sesión</a>
+      <p class="mt-2 text-sm text-slate-500">Si existe una cuenta con ese correo, te hemos enviado un enlace para cambiar la contraseña.</p>
+      <a href="login.html" class="mt-7 block rounded-xl bg-violet-600 px-4 py-3 text-sm font-bold text-white transition hover:bg-violet-500">Volver a iniciar sesión</a>
     </div>
   </div>
 
