@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flow · Mapa del prototipo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="flex min-h-screen flex-col bg-slate-950 font-sans text-white antialiased">
+
+  <!-- Fondo decorativo -->
+  <div class="pointer-events-none fixed inset-0 overflow-hidden">
+    <div class="absolute -left-40 -top-40 h-[32rem] w-[32rem] rounded-full bg-violet-700/25 blur-3xl"></div>
+    <div class="absolute -right-40 top-40 h-[28rem] w-[28rem] rounded-full bg-fuchsia-600/15 blur-3xl"></div>
+    <div class="absolute inset-0 bg-[linear-gradient(to_right,rgba(255,255,255,0.04)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.04)_1px,transparent_1px)] bg-[size:48px_48px] [mask-image:linear-gradient(to_bottom,black,transparent_70%)]"></div>
+  </div>
+
+  <main class="relative mx-auto w-full max-w-6xl px-6 py-14 lg:px-10">
+    <div class="flex flex-col items-center text-center">
+      <a href="index.html" class="inline-flex items-center gap-2.5"><span class="relative mt-1.5 block h-9 w-10 shrink-0">
+            <span class="absolute -top-1.5 left-1/2 h-2 w-0.5 -translate-x-1/2 rounded-full bg-violet-300"></span>
+            <span class="absolute -top-2.5 left-1/2 h-1.5 w-1.5 -translate-x-1/2 rounded-full bg-amber-300"></span>
+            <span class="absolute inset-0 rounded-[48%_48%_42%_42%] bg-gradient-to-br from-violet-400 via-violet-500 to-fuchsia-500 shadow-lg shadow-fuchsia-500/30"></span>
+            <span class="absolute inset-x-0 top-2.5 flex justify-center gap-1">
+              <span class="grid h-3.5 w-3 place-items-center rounded-full bg-white"><span class="h-1.5 w-1.5 translate-y-px rounded-full bg-slate-900"></span></span>
+              <span class="grid h-3.5 w-3 place-items-center rounded-full bg-white"><span class="h-1.5 w-1.5 translate-y-px rounded-full bg-slate-900"></span></span>
+            </span>
+            <span class="absolute left-1/2 top-[1.5rem] h-1 w-2.5 -translate-x-1/2 rounded-b-full bg-slate-900"></span>
+          </span><span class="text-2xl font-black tracking-tight">Flow<span class="text-fuchsia-400">.</span></span></a>
+      <h1 class="mt-6 text-4xl font-black tracking-tight sm:text-5xl">Mapa del <span class="bg-gradient-to-r from-fuchsia-300 to-amber-200 bg-clip-text text-transparent">prototipo</span></h1>
+      <p class="mt-3 max-w-xl text-white/50">Todas las pantallas y ventanas emergentes de Flow en un solo sitio. Solo HTML y Tailwind, sin JavaScript.</p>
+      <p class="mt-4 rounded-full border border-white/10 bg-white/5 px-4 py-1.5 text-xs text-white/60">25 pantallas y ventanas</p>
+    </div>
+
+    <section class="mt-10">
+      <div class="flex items-center gap-3">
+        <h2 class="text-xs font-semibold uppercase tracking-[0.2em] text-white/50">Acceso</h2>
+        <span class="rounded-full bg-white/10 px-2 py-0.5 text-[11px] text-white/60">3</span>
+        <span class="h-px flex-1 bg-white/10"></span>
+      </div>
+      <div class="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          <a href="login.html" class="group flex items-start gap-4 rounded-2xl border border-white/10 bg-white/[0.04] p-4 transition hover:-translate-y-0.5 hover:border-fuchsia-400/40 hover:bg-white/[0.07]">
+            <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-white/10 text-xl">🔑</span>
+            <span class="min-w-0 flex-1">
+              <span class="block font-semibold group-hover:text-fuchsia-200">Iniciar sesión</span>
+              <span class="block text-sm text-white/50">Entrar con usuario, correo o Google.</span>
+              <span class="mt-1.5 block truncate font-mono text-[11px] text-white/30">login.html</span>
+            </span>
+            <span class="text-white/30 transition group-hover:translate-x-1 group-hover:text-fuchsia-300">→</span>
+          </a>
+          <a href="registro.html" class="group flex items-start gap-4 rounded-2xl border border-white/10 bg-white/[0.04] p-4 transition hover:-translate-y-0.5 hover:border-fuchsia-400/40 hover:bg-white/[0.07]">
+            <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-white/10 text-xl">✍️</span>
+            <span class="min-w-0 flex-1">
+              <span class="block font-semibold group-hover:text-fuchsia-200">Registro</span>
+              <span class="block text-sm text-white/50">Crear una cuenta nueva.</span>
+              <span class="mt-1.5 block truncate font-mono text-[11px] text-white/30">registro.html</span>
+            </span>
+            <span class="text-white/30 transition group-hover:translate-x-1 group-hover:text-fuchsia-300">→</span>
+          </a>
+          <a href="recuperar.html" class="group flex items-start gap-4 rounded-2xl border border-white/10 bg-white/[0.04] p-4 transition hover:-translate-y-0.5 hover:border-fuchsia-400/40 hover:bg-white/[0.07]">
+            <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-white/10 text-xl">📨</span>
+            <span class="min-w-0 flex-1">
+              <span class="block font-semibold group-hover:text-fuchsia-200">Recuperar contraseña</span>
+              <span class="block text-sm text-white/50">Recibir un enlace para cambiarla.</span>
+              <span class="mt-1.5 block truncate font-mono text-[11px] text-white/30">recuperar.html</span>
+            </span>
+            <span class="text-white/30 transition group-hover:translate-x-1 group-hover:text-fuchsia-300">→</span>
+          </a>
+      </div>
+    </section>
+    <section class="mt-10">
+      <div class="flex items-center gap-3">
+        <h2 class="text-xs font-semibold uppercase tracking-[0.2em] text-white/50">Principal</h2>
+        <span class="rounded-full bg-white/10 px-2 py-0.5 text-[11px] text-white/60">6</span>
+        <span class="h-px flex-1 bg-white/10"></span>
+      </div>
+      <div class="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          <a href="index.html" class="group flex items-start gap-4 rounded-2xl border border-white/10 bg-white/[0.04] p-4 transition hover:-translate-y-0.5 hover:border-fuchsia-400/40 hover:bg-white/[0.07]">
+            <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-white/10 text-xl">🏠</span>
+            <span class="min-w-0 flex-1">
+              <span class="block font-semibold group-hover:text-fuchsia-200">Inicio</span>
+              <span class="block text-sm text-white/50">Mascota, stats, crear sala y Ticketzone.</span>
+              <span class="mt-1.5 block truncate font-mono text-[11px] text-white/30">index.html</span>
+            </span>
+            <span class="text-white/30 transition group-hover:translate-x-1 group-hover:text-fuchsia-300">→</span>
+          </a>
+          <a href="buscar.html" class="group flex items-start gap-4 rounded-2xl border border-white/10 bg-white/[0.04] p-4 transition hover:-translate-y-0.5 hover:border-fuchsia-400/40 hover:bg-white/[0.07]">
+            <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-white/10 text-xl">🔎</span>
+            <span class="min-w-0 flex-1">
+              <span class="block font-semibold group-hover:text-fuchsia-200">Buscar sala</span>
+              <span class="block text-sm text-white/50">Resultados con filtros.</span>
+              <span class="mt-1.5 block truncate font-mono text-[11px] text-white/30">buscar.html</span>
+            </span>
+            <span class="text-white/30 transition group-hover:translate-x-1 group-hover:text-fuchsia-300">→</span>
+          </a>
+          <a href="juego-futbol.html" class="group flex items-start gap-4 rounded-2xl border border-white/10 bg-white/[0.04] p-4 transition hover:-translate-y-0.5 hover:border-fuchsia-400/40 hover:bg-white/[0.07]">
+            <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-white/10 text-xl">⚽</span>
+            <span class="min-w-0 flex-1">
+              <span class="block font-semibold group-hover:text-fuchsia-200">Juego: Fútbol</span>
+              <span class="block text-sm text-white/50">Ficha del juego y sus salas.</span>
+              <span class="mt-1.5 block truncate font-mono text-[11px] text-white/30">juego-futbol.html</span>
+            </span>
+            <span class="text-white/30 transition group-hover:translate-x-1 group-hover:text-fuchsia-300">→</span>
+          </a>
+          <a href="juego-basquet.html" class="group flex items-start gap-4 rounded-2xl border border-white/10 bg-white/[0.04] p-4 transition hover:-translate-y-0.5 hover:border-fuchsia-400/40 hover:bg-white/[0.07]">
+            <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-white/10 text-xl">🏀</span>
+            <span class="min-w-0 flex-1">
+              <span class="block font-semibold group-hover:text-fuchsia-200">Juego: Básquet</span>
+              <span class="block text-sm text-white/50">Ficha del juego y sus salas.</span>
+              <span class="mt-1.5 block truncate font-mono text-[11px] text-white/30">juego-basquet.html</span>
+            </span>
+            <span class="text-white/30 transition group-hover:translate-x-1 group-hover:text-fuchsia-300">→</span>
+          </a>
+          <a href="juego-trivia.html" class="group flex items-start gap-4 rounded-2xl border border-white/10 bg-white/[0.04] p-4 transition hover:-translate-y-0.5 hover:border-fuchsia-400/40 hover:bg-white/[0.07]">
+            <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-white/10 text-xl">🧠</span>
+            <span class="min-w-0 flex-1">
+              <span class="block font-semibold group-hover:text-fuchsia-200">Juego: Trivia</span>
+              <span class="block text-sm text-white/50">Ficha del juego y sus salas.</span>
+              <span class="mt-1.5 block truncate font-mono text-[11px] text-white/30">juego-trivia.html</span>
+            </span>
+            <span class="text-white/30 transition group-hover:translate-x-1 group-hover:text-fuchsia-300">→</span>
+          </a>
+          <a href="juego-enigmas.html" class="group flex items-start gap-4 rounded-2xl border border-white/10 bg-white/[0.04] p-4 transition hover:-translate-y-0.5 hover:border-fuchsia-400/40 hover:bg-white/[0.07]">
+            <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-white/10 text-xl">🧩</span>
+            <span class="min-w-0 flex-1">
+              <span class="block font-semibold group-hover:text-fuchsia-200">Juego: Enigmas</span>
+              <span class="block text-sm text-white/50">Ficha del juego y sus salas.</span>
+              <span class="mt-1.5 block truncate font-mono text-[11px] text-white/30">juego-enigmas.html</span>
+            </span>
+            <span class="text-white/30 transition group-hover:translate-x-1 group-hover:text-fuchsia-300">→</span>
+          </a>
+      </div>
+    </section>
+    <section class="mt-10">
+      <div class="flex items-center gap-3">
+        <h2 class="text-xs font-semibold uppercase tracking-[0.2em] text-white/50">Salas</h2>
+        <span class="rounded-full bg-white/10 px-2 py-0.5 text-[11px] text-white/60">3</span>
+        <span class="h-px flex-1 bg-white/10"></span>
+      </div>
+      <div class="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          <a href="crear-sala.html" class="group flex items-start gap-4 rounded-2xl border border-white/10 bg-white/[0.04] p-4 transition hover:-translate-y-0.5 hover:border-fuchsia-400/40 hover:bg-white/[0.07]">
+            <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-white/10 text-xl">➕</span>
+            <span class="min-w-0 flex-1">
+              <span class="block font-semibold group-hover:text-fuchsia-200">Crear sala</span>
+              <span class="block text-sm text-white/50">Nombre, privacidad, contraseña e invitar amigos.</span>
+              <span class="mt-1.5 block truncate font-mono text-[11px] text-white/30">crear-sala.html</span>
+            </span>
+            <span class="text-white/30 transition group-hover:translate-x-1 group-hover:text-fuchsia-300">→</span>
+          </a>
+          <a href="sala.html" class="group flex items-start gap-4 rounded-2xl border border-white/10 bg-white/[0.04] p-4 transition hover:-translate-y-0.5 hover:border-fuchsia-400/40 hover:bg-white/[0.07]">
+            <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-white/10 text-xl">🚪</span>
+            <span class="min-w-0 flex-1">
+              <span class="block font-semibold group-hover:text-fuchsia-200">Sala</span>
+              <span class="block text-sm text-white/50">Jugadores y juegos antes de empezar.</span>
+              <span class="mt-1.5 block truncate font-mono text-[11px] text-white/30">sala.html</span>
+            </span>
+            <span class="text-white/30 transition group-hover:translate-x-1 group-hover:text-fuchsia-300">→</span>
+          </a>
+          <a href="partida.html" class="group flex items-start gap-4 rounded-2xl border border-white/10 bg-white/[0.04] p-4 transition hover:-translate-y-0.5 hover:border-fuchsia-400/40 hover:bg-white/[0.07]">
+            <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-white/10 text-xl">🎮</span>
+            <span class="min-w-0 flex-1">
+              <span class="block font-semibold group-hover:text-fuchsia-200">Partida</span>
+              <span class="block text-sm text-white/50">Marcador, campo, clasificación y chat.</span>
+              <span class="mt-1.5 block truncate font-mono text-[11px] text-white/30">partida.html</span>
+            </span>
+            <span class="text-white/30 transition group-hover:translate-x-1 group-hover:text-fuchsia-300">→</span>
+          </a>
+      </div>
+    </section>
+    <section class="mt-10">
+      <div class="flex items-center gap-3">
+        <h2 class="text-xs font-semibold uppercase tracking-[0.2em] text-white/50">Perfil y social</h2>
+        <span class="rounded-full bg-white/10 px-2 py-0.5 text-[11px] text-white/60">5</span>
+        <span class="h-px flex-1 bg-white/10"></span>
+      </div>
+      <div class="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          <a href="perfil.html" class="group flex items-start gap-4 rounded-2xl border border-white/10 bg-white/[0.04] p-4 transition hover:-translate-y-0.5 hover:border-fuchsia-400/40 hover:bg-white/[0.07]">
+            <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-white/10 text-xl">👤</span>
+            <span class="min-w-0 flex-1">
+              <span class="block font-semibold group-hover:text-fuchsia-200">Mi perfil</span>
+              <span class="block text-sm text-white/50">Datos y lista de amigos.</span>
+              <span class="mt-1.5 block truncate font-mono text-[11px] text-white/30">perfil.html</span>
+            </span>
+            <span class="text-white/30 transition group-hover:translate-x-1 group-hover:text-fuchsia-300">→</span>
+          </a>
+          <a href="editar-perfil.html" class="group flex items-start gap-4 rounded-2xl border border-white/10 bg-white/[0.04] p-4 transition hover:-translate-y-0.5 hover:border-fuchsia-400/40 hover:bg-white/[0.07]">
+            <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-white/10 text-xl">✏️</span>
+            <span class="min-w-0 flex-1">
+              <span class="block font-semibold group-hover:text-fuchsia-200">Editar perfil</span>
+              <span class="block text-sm text-white/50">Avatar, datos y contraseña.</span>
+              <span class="mt-1.5 block truncate font-mono text-[11px] text-white/30">editar-perfil.html</span>
+            </span>
+            <span class="text-white/30 transition group-hover:translate-x-1 group-hover:text-fuchsia-300">→</span>
+          </a>
+          <a href="amigos.html" class="group flex items-start gap-4 rounded-2xl border border-white/10 bg-white/[0.04] p-4 transition hover:-translate-y-0.5 hover:border-fuchsia-400/40 hover:bg-white/[0.07]">
+            <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-white/10 text-xl">🤝</span>
+            <span class="min-w-0 flex-1">
+              <span class="block font-semibold group-hover:text-fuchsia-200">Añadir amigos</span>
+              <span class="block text-sm text-white/50">Buscar gente y gestionar solicitudes.</span>
+              <span class="mt-1.5 block truncate font-mono text-[11px] text-white/30">amigos.html</span>
+            </span>
+            <span class="text-white/30 transition group-hover:translate-x-1 group-hover:text-fuchsia-300">→</span>
+          </a>
+          <a href="notificaciones.html" class="group flex items-start gap-4 rounded-2xl border border-white/10 bg-white/[0.04] p-4 transition hover:-translate-y-0.5 hover:border-fuchsia-400/40 hover:bg-white/[0.07]">
+            <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-white/10 text-xl">🔔</span>
+            <span class="min-w-0 flex-1">
+              <span class="block font-semibold group-hover:text-fuchsia-200">Notificaciones</span>
+              <span class="block text-sm text-white/50">Invitaciones, amistad y logros.</span>
+              <span class="mt-1.5 block truncate font-mono text-[11px] text-white/30">notificaciones.html</span>
+            </span>
+            <span class="text-white/30 transition group-hover:translate-x-1 group-hover:text-fuchsia-300">→</span>
+          </a>
+          <a href="ajustes.html" class="group flex items-start gap-4 rounded-2xl border border-white/10 bg-white/[0.04] p-4 transition hover:-translate-y-0.5 hover:border-fuchsia-400/40 hover:bg-white/[0.07]">
+            <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-white/10 text-xl">⚙️</span>
+            <span class="min-w-0 flex-1">
+              <span class="block font-semibold group-hover:text-fuchsia-200">Ajustes</span>
+              <span class="block text-sm text-white/50">Privacidad, música y efectos.</span>
+              <span class="mt-1.5 block truncate font-mono text-[11px] text-white/30">ajustes.html</span>
+            </span>
+            <span class="text-white/30 transition group-hover:translate-x-1 group-hover:text-fuchsia-300">→</span>
+          </a>
+      </div>
+    </section>
+    <section class="mt-10">
+      <div class="flex items-center gap-3">
+        <h2 class="text-xs font-semibold uppercase tracking-[0.2em] text-white/50">Ventanas emergentes</h2>
+        <span class="rounded-full bg-white/10 px-2 py-0.5 text-[11px] text-white/60">7</span>
+        <span class="h-px flex-1 bg-white/10"></span>
+      </div>
+      <div class="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          <a href="index.html#invitacion" class="group flex items-start gap-4 rounded-2xl border border-white/10 bg-white/[0.04] p-4 transition hover:-translate-y-0.5 hover:border-fuchsia-400/40 hover:bg-white/[0.07]">
+            <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-white/10 text-xl">✉️</span>
+            <span class="min-w-0 flex-1">
+              <span class="block font-semibold group-hover:text-fuchsia-200">Invitación a sala</span>
+              <span class="block text-sm text-white/50">Unirse o rechazar, con barra de 5 s.</span>
+              <span class="mt-1.5 block truncate font-mono text-[11px] text-white/30">index.html#invitacion</span>
+            </span>
+            <span class="text-white/30 transition group-hover:translate-x-1 group-hover:text-fuchsia-300">→</span>
+          </a>
+          <a href="index.html#sala-privada" class="group flex items-start gap-4 rounded-2xl border border-white/10 bg-white/[0.04] p-4 transition hover:-translate-y-0.5 hover:border-fuchsia-400/40 hover:bg-white/[0.07]">
+            <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-white/10 text-xl">🔒</span>
+            <span class="min-w-0 flex-1">
+              <span class="block font-semibold group-hover:text-fuchsia-200">Contraseña de sala privada</span>
+              <span class="block text-sm text-white/50">Al entrar en una sala con candado.</span>
+              <span class="mt-1.5 block truncate font-mono text-[11px] text-white/30">index.html#sala-privada</span>
+            </span>
+            <span class="text-white/30 transition group-hover:translate-x-1 group-hover:text-fuchsia-300">→</span>
+          </a>
+          <a href="index.html#eliminar-sala" class="group flex items-start gap-4 rounded-2xl border border-white/10 bg-white/[0.04] p-4 transition hover:-translate-y-0.5 hover:border-fuchsia-400/40 hover:bg-white/[0.07]">
+            <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-white/10 text-xl">🗑️</span>
+            <span class="min-w-0 flex-1">
+              <span class="block font-semibold group-hover:text-fuchsia-200">Eliminar sala</span>
+              <span class="block text-sm text-white/50">Desde un ticket de administrador.</span>
+              <span class="mt-1.5 block truncate font-mono text-[11px] text-white/30">index.html#eliminar-sala</span>
+            </span>
+            <span class="text-white/30 transition group-hover:translate-x-1 group-hover:text-fuchsia-300">→</span>
+          </a>
+          <a href="perfil.html#eliminar-didac" class="group flex items-start gap-4 rounded-2xl border border-white/10 bg-white/[0.04] p-4 transition hover:-translate-y-0.5 hover:border-fuchsia-400/40 hover:bg-white/[0.07]">
+            <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-white/10 text-xl">💔</span>
+            <span class="min-w-0 flex-1">
+              <span class="block font-semibold group-hover:text-fuchsia-200">Eliminar amigo</span>
+              <span class="block text-sm text-white/50">Desde la lista de amigos.</span>
+              <span class="mt-1.5 block truncate font-mono text-[11px] text-white/30">perfil.html#eliminar-didac</span>
+            </span>
+            <span class="text-white/30 transition group-hover:translate-x-1 group-hover:text-fuchsia-300">→</span>
+          </a>
+          <a href="partida.html#abandonar" class="group flex items-start gap-4 rounded-2xl border border-white/10 bg-white/[0.04] p-4 transition hover:-translate-y-0.5 hover:border-fuchsia-400/40 hover:bg-white/[0.07]">
+            <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-white/10 text-xl">🏃</span>
+            <span class="min-w-0 flex-1">
+              <span class="block font-semibold group-hover:text-fuchsia-200">Abandonar partida</span>
+              <span class="block text-sm text-white/50">Desde la partida.</span>
+              <span class="mt-1.5 block truncate font-mono text-[11px] text-white/30">partida.html#abandonar</span>
+            </span>
+            <span class="text-white/30 transition group-hover:translate-x-1 group-hover:text-fuchsia-300">→</span>
+          </a>
+          <a href="editar-perfil.html#eliminar-cuenta" class="group flex items-start gap-4 rounded-2xl border border-white/10 bg-white/[0.04] p-4 transition hover:-translate-y-0.5 hover:border-fuchsia-400/40 hover:bg-white/[0.07]">
+            <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-white/10 text-xl">⚠️</span>
+            <span class="min-w-0 flex-1">
+              <span class="block font-semibold group-hover:text-fuchsia-200">Eliminar cuenta</span>
+              <span class="block text-sm text-white/50">Desde la zona peligrosa.</span>
+              <span class="mt-1.5 block truncate font-mono text-[11px] text-white/30">editar-perfil.html#eliminar-cuenta</span>
+            </span>
+            <span class="text-white/30 transition group-hover:translate-x-1 group-hover:text-fuchsia-300">→</span>
+          </a>
+          <a href="recuperar.html#enviado" class="group flex items-start gap-4 rounded-2xl border border-white/10 bg-white/[0.04] p-4 transition hover:-translate-y-0.5 hover:border-fuchsia-400/40 hover:bg-white/[0.07]">
+            <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-white/10 text-xl">📬</span>
+            <span class="min-w-0 flex-1">
+              <span class="block font-semibold group-hover:text-fuchsia-200">Correo enviado</span>
+              <span class="block text-sm text-white/50">Tras pedir recuperar la contraseña.</span>
+              <span class="mt-1.5 block truncate font-mono text-[11px] text-white/30">recuperar.html#enviado</span>
+            </span>
+            <span class="text-white/30 transition group-hover:translate-x-1 group-hover:text-fuchsia-300">→</span>
+          </a>
+      </div>
+    </section>
+    <section class="mt-10">
+      <div class="flex items-center gap-3">
+        <h2 class="text-xs font-semibold uppercase tracking-[0.2em] text-white/50">Otros</h2>
+        <span class="rounded-full bg-white/10 px-2 py-0.5 text-[11px] text-white/60">1</span>
+        <span class="h-px flex-1 bg-white/10"></span>
+      </div>
+      <div class="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          <a href="404.html" class="group flex items-start gap-4 rounded-2xl border border-white/10 bg-white/[0.04] p-4 transition hover:-translate-y-0.5 hover:border-fuchsia-400/40 hover:bg-white/[0.07]">
+            <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-white/10 text-xl">🧭</span>
+            <span class="min-w-0 flex-1">
+              <span class="block font-semibold group-hover:text-fuchsia-200">Página 404</span>
+              <span class="block text-sm text-white/50">Cuando un enlace no existe.</span>
+              <span class="mt-1.5 block truncate font-mono text-[11px] text-white/30">404.html</span>
+            </span>
+            <span class="text-white/30 transition group-hover:translate-x-1 group-hover:text-fuchsia-300">→</span>
+          </a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

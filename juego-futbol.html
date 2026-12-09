@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flow · Fútbol</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="flex min-h-screen flex-col bg-slate-950 font-sans text-white antialiased">
+
+  <!-- Fondo decorativo -->
+  <div class="pointer-events-none fixed inset-0 overflow-hidden">
+    <div class="absolute -left-40 -top-40 h-[32rem] w-[32rem] rounded-full bg-violet-700/25 blur-3xl"></div>
+    <div class="absolute -right-40 top-40 h-[28rem] w-[28rem] rounded-full bg-fuchsia-600/15 blur-3xl"></div>
+    <div class="absolute inset-0 bg-[linear-gradient(to_right,rgba(255,255,255,0.04)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.04)_1px,transparent_1px)] bg-[size:48px_48px] [mask-image:linear-gradient(to_bottom,black,transparent_70%)]"></div>
+  </div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="sticky top-0 z-40 border-b border-white/10 bg-slate-950/70 backdrop-blur-xl">
+    <div class="relative mx-auto flex h-16 max-w-7xl items-center justify-between px-6 lg:px-10">
+      <!-- Perfil -->
+      <a href="perfil.html" class="flex items-center gap-3 rounded-xl py-1.5 pl-1.5 pr-3 transition hover:bg-white/5">
+        <span class="grid h-9 w-9 place-items-center rounded-xl bg-gradient-to-br from-amber-300 to-rose-500 text-xs font-bold text-slate-950">SA</span>
+        <span class="hidden text-sm font-semibold sm:block">Sergio</span>
+      </a>
+
+      <!-- Logo centrado -->
+      <a href="index.html" class="absolute left-1/2 flex -translate-x-1/2 items-center gap-2.5">
+        <span class="relative mt-1.5 block h-9 w-10 shrink-0">
+            <span class="absolute -top-1.5 left-1/2 h-2 w-0.5 -translate-x-1/2 rounded-full bg-violet-300"></span>
+            <span class="absolute -top-2.5 left-1/2 h-1.5 w-1.5 -translate-x-1/2 rounded-full bg-amber-300"></span>
+            <span class="absolute inset-0 rounded-[48%_48%_42%_42%] bg-gradient-to-br from-violet-400 via-violet-500 to-fuchsia-500 shadow-lg shadow-fuchsia-500/30"></span>
+            <span class="absolute inset-x-0 top-2.5 flex justify-center gap-1">
+              <span class="grid h-3.5 w-3 place-items-center rounded-full bg-white"><span class="h-1.5 w-1.5 translate-y-px rounded-full bg-slate-900"></span></span>
+              <span class="grid h-3.5 w-3 place-items-center rounded-full bg-white"><span class="h-1.5 w-1.5 translate-y-px rounded-full bg-slate-900"></span></span>
+            </span>
+            <span class="absolute left-1/2 top-[1.5rem] h-1 w-2.5 -translate-x-1/2 rounded-b-full bg-slate-900"></span>
+          </span>
+        <span class="hidden text-xl font-black sm:inline tracking-tight">Flow<span class="text-fuchsia-400">.</span></span>
+      </a>
+
+      <!-- Acciones -->
+      <div class="flex items-center gap-1">
+        <a href="amigos.html" class="grid h-10 w-10 place-items-center rounded-xl text-white/70 transition hover:bg-white/5 hover:text-white" aria-label="Amigos">
+          <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19.1a9.4 9.4 0 0 0 2.6.4 9.3 9.3 0 0 0 4.1-1 4.1 4.1 0 0 0-7.5-2.5M15 19.1v0a12.3 12.3 0 0 1-6.4 1.6c-2.3 0-4.5-.6-6.4-1.7v-.1a6.4 6.4 0 0 1 12.8 0v.2ZM12 6.4a3.4 3.4 0 1 1-6.8 0 3.4 3.4 0 0 1 6.8 0Zm8.3 2.2a2.6 2.6 0 1 1-5.3 0 2.6 2.6 0 0 1 5.3 0Z"/></svg>
+        </a>
+        <a href="notificaciones.html" class="relative grid h-10 w-10 place-items-center rounded-xl text-white/70 transition hover:bg-white/5 hover:text-white" aria-label="Notificaciones">
+          <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M14.9 17.1a24 24 0 0 0 5.4-1.3A8.97 8.97 0 0 1 18 9.75V9a6 6 0 0 0-12 0v.75a8.97 8.97 0 0 1-2.3 6.02c1.7.6 3.5 1.1 5.4 1.3m5.8 0a24.3 24.3 0 0 1-5.8 0m5.8 0a3 3 0 1 1-5.8 0"/></svg>
+          <span class="absolute right-2 top-2 h-2.5 w-2.5 rounded-full bg-fuchsia-500 ring-2 ring-slate-950"></span>
+        </a>
+        <a href="ajustes.html" class="grid h-10 w-10 place-items-center rounded-xl text-white/70 transition hover:bg-white/5 hover:text-white" aria-label="Ajustes">
+          <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M10.3 4.3c.4-1.8 3-1.8 3.4 0a1.7 1.7 0 0 0 2.6 1.1c1.5-.9 3.3.8 2.4 2.4a1.7 1.7 0 0 0 1 2.5c1.8.5 1.8 3 0 3.5a1.7 1.7 0 0 0-1 2.5c.9 1.6-.9 3.3-2.4 2.4a1.7 1.7 0 0 0-2.6 1c-.4 1.9-3 1.9-3.4 0a1.7 1.7 0 0 0-2.6-1c-1.5.9-3.3-.8-2.4-2.4a1.7 1.7 0 0 0-1-2.5c-1.8-.5-1.8-3 0-3.5a1.7 1.7 0 0 0 1-2.5c-.9-1.6.9-3.3 2.4-2.4a1.7 1.7 0 0 0 2.6-1Z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="relative mx-auto w-full max-w-7xl px-6 py-12 lg:px-10">
+    <a href="index.html" class="inline-flex items-center gap-2 text-sm text-white/50 transition hover:text-white">← Volver al inicio</a>
+
+    <section class="mt-6 grid items-center gap-8 overflow-hidden rounded-3xl border border-white/10 bg-white/[0.04] p-8 md:grid-cols-[auto_1fr] lg:p-10">
+      <div class="grid h-36 w-36 place-items-center rounded-[2rem] bg-gradient-to-br from-lime-400 to-emerald-600 text-7xl shadow-2xl ring-8 ring-white/5">⚽</div>
+      <div>
+        <p class="text-xs font-semibold uppercase tracking-[0.2em] text-white/50">Juego</p>
+        <h1 class="mt-2 text-5xl font-black tracking-tight">Fútbol</h1>
+        <p class="mt-3 max-w-2xl text-white/60">Partidos rápidos de 3 minutos entre dos equipos. Marca más goles que el rival antes de que acabe el tiempo.</p>
+        <div class="mt-5 flex flex-wrap gap-2 text-xs">
+          <span class="rounded-full bg-white/5 px-3 py-1.5">👥 2–12 jugadores</span>
+          <span class="rounded-full bg-white/5 px-3 py-1.5">⏱️ 3 min</span>
+          <span class="rounded-full bg-white/5 px-3 py-1.5">🟢 3 salas abiertas</span>
+        </div>
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a href="crear-sala.html" class="rounded-2xl bg-gradient-to-r from-violet-600 to-fuchsia-600 px-8 py-4 font-bold shadow-xl shadow-violet-600/40 ring-1 ring-white/20 transition hover:scale-105">Crear sala de Fútbol</a>
+          <a href="buscar.html" class="rounded-2xl border border-white/15 bg-white/5 px-6 py-4 text-sm font-semibold transition hover:bg-white/10">Buscar partida</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="mt-10 grid gap-8 lg:grid-cols-[320px_1fr]">
+      <section class="rounded-3xl border border-white/10 bg-white/[0.04] p-6 backdrop-blur h-fit">
+        <h2 class="text-xs font-semibold uppercase tracking-[0.2em] text-white/50">Cómo se juega</h2>
+        <ul class="mt-5 space-y-3 text-sm text-white/80"><li class="flex items-start gap-3"><span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-fuchsia-500/20 text-[10px] text-fuchsia-300">✓</span>Equipos de 2 a 6 jugadores</li><li class="flex items-start gap-3"><span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-fuchsia-500/20 text-[10px] text-fuchsia-300">✓</span>Partidos de 3 minutos</li><li class="flex items-start gap-3"><span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-fuchsia-500/20 text-[10px] text-fuchsia-300">✓</span>Flechas para moverte y espacio para chutar</li><li class="flex items-start gap-3"><span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-fuchsia-500/20 text-[10px] text-fuchsia-300">✓</span>Gana el equipo con más goles</li></ul>
+      </section>
+      <section>
+        <h2 class="text-xs font-semibold uppercase tracking-[0.2em] text-white/50">Salas abiertas de Fútbol</h2>
+        <div class="mt-5 grid gap-x-6 gap-y-5 md:grid-cols-2">
+        <a href="sala.html" class="group relative flex -rotate-1 border border-lime-300 bg-lime-200 text-slate-800 shadow-lg shadow-black/30 transition duration-200 hover:z-10 hover:rotate-0 hover:scale-[1.03]">
+          <div class="flex-1 p-2">
+            <div class="h-full rounded-md border-2 border-dashed border-lime-400/60 px-4 py-3">
+              <div class="flex items-center gap-2">
+                <h3 class="truncate text-lg font-bold">Fútbol de los jueves</h3>
+                <span class="grid h-6 min-w-6 shrink-0 place-items-center rounded-full bg-lime-300 px-2 text-xs font-bold">6</span>
+                
+              </div>
+              <p class="mt-1 flex items-center gap-2 text-sm text-slate-700"><span>⚽</span>Fútbol (Español)</p>
+            </div>
+          </div>
+          <div class="relative flex w-14 shrink-0 items-center justify-center border-l-2 border-dashed border-lime-400/60 bg-lime-300/60">
+            <span class="rotate-180 font-mono text-lg font-black tracking-widest text-lime-900/40 [writing-mode:vertical-rl]">FT10</span>
+          </div>
+          <span class="absolute -right-px top-1/2 h-9 w-[1.125rem] -translate-y-1/2 rounded-l-full border border-r-0 border-lime-300 bg-slate-950"></span>
+        </a>
+        <a href="sala.html" class="group relative flex rotate-1 border border-lime-300 bg-lime-200 text-slate-800 shadow-lg shadow-black/30 transition duration-200 hover:z-10 hover:rotate-0 hover:scale-[1.03]">
+          <div class="flex-1 p-2">
+            <div class="h-full rounded-md border-2 border-dashed border-lime-400/60 px-4 py-3">
+              <div class="flex items-center gap-2">
+                <h3 class="truncate text-lg font-bold">Pachanga rápida</h3>
+                <span class="grid h-6 min-w-6 shrink-0 place-items-center rounded-full bg-lime-300 px-2 text-xs font-bold">4</span>
+                
+              </div>
+              <p class="mt-1 flex items-center gap-2 text-sm text-slate-700"><span>⚽</span>Fútbol (Español)</p>
+            </div>
+          </div>
+          <div class="relative flex w-14 shrink-0 items-center justify-center border-l-2 border-dashed border-lime-400/60 bg-lime-300/60">
+            <span class="rotate-180 font-mono text-lg font-black tracking-widest text-lime-900/40 [writing-mode:vertical-rl]">GOL7</span>
+          </div>
+          <span class="absolute -right-px top-1/2 h-9 w-[1.125rem] -translate-y-1/2 rounded-l-full border border-r-0 border-lime-300 bg-slate-950"></span>
+        </a>
+        <a href="#sala-privada" class="group relative flex rotate-[0.5deg] border border-lime-300 bg-lime-200 text-slate-800 shadow-lg shadow-black/30 transition duration-200 hover:z-10 hover:rotate-0 hover:scale-[1.03]">
+          <div class="flex-1 p-2">
+            <div class="h-full rounded-md border-2 border-dashed border-lime-400/60 px-4 py-3">
+              <div class="flex items-center gap-2">
+                <h3 class="truncate text-lg font-bold">Liga de amigos</h3>
+                <span class="grid h-6 min-w-6 shrink-0 place-items-center rounded-full bg-lime-300 px-2 text-xs font-bold">9</span>
+                <span class="ml-auto text-base" title="Sala privada">🔒</span>
+              </div>
+              <p class="mt-1 flex items-center gap-2 text-sm text-slate-700"><span>⚽</span>Fútbol (English)</p>
+            </div>
+          </div>
+          <div class="relative flex w-14 shrink-0 items-center justify-center border-l-2 border-dashed border-lime-400/60 bg-lime-300/60">
+            <span class="rotate-180 font-mono text-lg font-black tracking-widest text-lime-900/40 [writing-mode:vertical-rl]">LIGA</span>
+          </div>
+          <span class="absolute -right-px top-1/2 h-9 w-[1.125rem] -translate-y-1/2 rounded-l-full border border-r-0 border-lime-300 bg-slate-950"></span>
+        </a>
+        </div>
+      </section>
+    </div>
+
+    <div class="mt-12">
+      <h2 class="text-xs font-semibold uppercase tracking-[0.2em] text-white/50">Otros juegos</h2>
+      <div class="mt-4 flex flex-wrap gap-2"><a href="juego-basquet.html" class="flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-2 text-sm text-white/70 transition hover:bg-white/10"><span>🏀</span>Básquet</a><a href="juego-trivia.html" class="flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-2 text-sm text-white/70 transition hover:bg-white/10"><span>🧠</span>Trivia</a><a href="juego-enigmas.html" class="flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-2 text-sm text-white/70 transition hover:bg-white/10"><span>🧩</span>Enigmas</a></div>
+    </div>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="relative mt-auto border-t border-white/10 bg-slate-950/80">
+    <div class="mx-auto grid max-w-7xl gap-10 px-6 py-12 md:grid-cols-[1fr_auto] lg:px-10">
+      <div>
+        <a href="index.html" class="inline-flex items-center gap-2.5">
+          <span class="relative mt-1.5 block h-9 w-10 shrink-0">
+            <span class="absolute -top-1.5 left-1/2 h-2 w-0.5 -translate-x-1/2 rounded-full bg-violet-300"></span>
+            <span class="absolute -top-2.5 left-1/2 h-1.5 w-1.5 -translate-x-1/2 rounded-full bg-amber-300"></span>
+            <span class="absolute inset-0 rounded-[48%_48%_42%_42%] bg-gradient-to-br from-violet-400 via-violet-500 to-fuchsia-500 shadow-lg shadow-fuchsia-500/30"></span>
+            <span class="absolute inset-x-0 top-2.5 flex justify-center gap-1">
+              <span class="grid h-3.5 w-3 place-items-center rounded-full bg-white"><span class="h-1.5 w-1.5 translate-y-px rounded-full bg-slate-900"></span></span>
+              <span class="grid h-3.5 w-3 place-items-center rounded-full bg-white"><span class="h-1.5 w-1.5 translate-y-px rounded-full bg-slate-900"></span></span>
+            </span>
+            <span class="absolute left-1/2 top-[1.5rem] h-1 w-2.5 -translate-x-1/2 rounded-b-full bg-slate-900"></span>
+          </span>
+          <span class="text-xl font-black tracking-tight">Flow<span class="text-fuchsia-400">.</span></span>
+        </a>
+        <form action="buscar.html" class="mt-6 flex max-w-md items-center gap-2 rounded-full border border-white/10 bg-white/5 p-1.5 pl-5 focus-within:border-fuchsia-400/60 focus-within:ring-4 focus-within:ring-fuchsia-500/10">
+          <svg class="h-4 w-4 shrink-0 text-white/40" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="m21 21-5.2-5.2M10.5 18a7.5 7.5 0 1 0 0-15 7.5 7.5 0 0 0 0 15Z"/></svg>
+          <input type="text" placeholder="Buscar sala por nombre o código…" class="w-full bg-transparent text-sm text-white placeholder-white/40 focus:outline-none" />
+          <button type="submit" class="shrink-0 whitespace-nowrap rounded-full bg-white px-4 py-2 text-xs font-bold text-slate-900 transition hover:bg-fuchsia-100">Buscar sala</button>
+        </form>
+        <p class="mt-6 text-sm text-white/40">Hecho por <span class="text-white/70">Sergio</span> · <span class="text-white/70">Didac</span> · <span class="text-white/70">Víctor</span> · <a href="mapa.html" class="text-fuchsia-300 hover:underline">Mapa del prototipo</a></p>
+      </div>
+
+      <div>
+        <h4 class="text-xs font-semibold uppercase tracking-[0.2em] text-white/40">Juegos</h4>
+        <ul class="mt-4 space-y-2.5 text-sm">
+          <li><a href="juego-futbol.html" class="flex items-center gap-2 text-white/70 transition hover:text-white"><span>⚽</span>Fútbol</a></li>
+          <li><a href="juego-basquet.html" class="flex items-center gap-2 text-white/70 transition hover:text-white"><span>🏀</span>Básquet</a></li>
+          <li><a href="juego-trivia.html" class="flex items-center gap-2 text-white/70 transition hover:text-white"><span>🧠</span>Trivia</a></li>
+          <li><a href="juego-enigmas.html" class="flex items-center gap-2 text-white/70 transition hover:text-white"><span>🧩</span>Enigmas</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Pop-up de invitación (se abre con la campana) -->
+  <div id="invitacion" class="group invisible fixed inset-0 z-50 flex items-start justify-center bg-black/50 p-6 pt-24 opacity-0 backdrop-blur-sm transition duration-200 target:visible target:opacity-100">
+    <a href="#_" class="absolute inset-0 cursor-default" aria-label="Cerrar"></a>
+    <div class="relative w-full max-w-sm -translate-y-4 overflow-hidden rounded-3xl border border-white/10 bg-slate-900 shadow-2xl shadow-black/60 transition duration-300 group-target:translate-y-0">
+      <div class="p-7 text-center">
+        <div class="relative mx-auto w-fit">
+          <span class="grid h-16 w-16 place-items-center rounded-2xl bg-gradient-to-br from-sky-300 to-indigo-500 text-lg font-bold text-slate-950">DI</span>
+          <span class="absolute -bottom-1 -right-1 grid h-7 w-7 place-items-center rounded-full bg-fuchsia-500 text-sm ring-4 ring-slate-900">✉️</span>
+        </div>
+        <p class="mt-5 text-lg"><span class="font-bold">Didac</span> quiere que te unas</p>
+        <p class="mt-1 text-sm text-white/50">a la sala <span class="font-semibold text-fuchsia-300">Noche de trivia</span> · 5/8 jugadores</p>
+        <div class="mt-6 grid grid-cols-2 gap-3">
+          <a href="#_" class="rounded-xl border border-white/15 bg-white/5 px-4 py-3 text-sm font-semibold transition hover:bg-white/10">Rechazar</a>
+          <a href="sala.html" class="rounded-xl bg-gradient-to-r from-violet-600 to-fuchsia-600 px-4 py-3 text-sm font-semibold shadow-lg shadow-violet-600/30 transition hover:from-violet-500 hover:to-fuchsia-500">Unirse</a>
+        </div>
+      </div>
+      <div class="flex items-center gap-3 border-t border-white/10 px-7 py-3">
+        <div class="h-1.5 flex-1 overflow-hidden rounded-full bg-white/10">
+          <div class="h-full w-full rounded-full bg-gradient-to-r from-violet-500 to-fuchsia-400 transition-[width] duration-[5000ms] ease-linear group-target:w-0"></div>
+        </div>
+        <span class="text-xs tabular-nums text-white/40">5 s</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Pop-up contraseña de sala privada -->
+  <div id="sala-privada" class="group invisible fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-6 opacity-0 backdrop-blur-sm transition duration-200 target:visible target:opacity-100 ">
+    <a href="#_" class="absolute inset-0 cursor-default" aria-label="Cerrar"></a>
+    <div class="relative w-full max-w-sm scale-95 rounded-3xl border border-white/10 bg-slate-900 p-8 text-center shadow-2xl shadow-black/60 transition duration-200 group-target:scale-100">
+      <div class="mx-auto grid h-14 w-14 place-items-center rounded-2xl bg-fuchsia-500/15 text-2xl ring-1 ring-fuchsia-400/30">🔒</div>
+      <h3 class="mt-5 text-xl font-bold">Sala privada</h3>
+      <p class="mt-2 text-sm text-white/60">Introduce la contraseña que te ha pasado el anfitrión para entrar.</p>
+      <form action="sala.html" class="mt-6 text-left">
+        <label for="pass-sala" class="mb-1.5 block text-sm font-medium text-white/80">Contraseña</label>
+        <input id="pass-sala" type="password" placeholder="••••••••" class="w-full rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-sm text-white placeholder-white/30 transition focus:border-fuchsia-400/60 focus:bg-white/10 focus:outline-none focus:ring-4 focus:ring-fuchsia-500/10" />
+        <div class="mt-6 grid grid-cols-2 gap-3">
+          <a href="#_" class="rounded-xl border border-white/15 bg-white/5 px-4 py-3 text-center text-sm font-semibold transition hover:bg-white/10">Cancelar</a>
+          <button type="submit" class="rounded-xl bg-gradient-to-r from-violet-600 to-fuchsia-600 px-4 py-3 text-sm font-semibold shadow-lg shadow-violet-600/30 transition hover:from-violet-500 hover:to-fuchsia-500">Entrar</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+</body>
+</html>
