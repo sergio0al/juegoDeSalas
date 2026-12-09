@@ -1,3 +1,9 @@
+como arrancarlo
+npm install
+npm run dev
+
+paginas en src/paginas, componentes en src/componentes, el html viejo en html
+
 absolute: posición absoluta
 aspect-[16/10]: proporción fija
 block: elemento bloque
