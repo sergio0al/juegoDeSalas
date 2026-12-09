@@ -75,7 +75,7 @@ export default function App(){
     const conMarco = !sinMarco.includes(pagina)
 
     return(
-        <div className="flex min-h-screen flex-col bg-slate-50 font-sans text-slate-900 antialiased">
+        <div className="relative isolate flex min-h-screen flex-col bg-slate-50 font-sans text-slate-900 antialiased">
             {pagina !== "indice" && <Fondo />}
             {conMarco && pagina !== "inicio" && <Header irA={irA} abrirModal={abrirModal} />}
 
