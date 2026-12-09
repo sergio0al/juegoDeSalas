@@ -92,9 +92,45 @@
           Crea tu sala, invita a tus amigos o únete a una partida pública. Todo fluye a partir de aquí.
         </p>
 
-        <div class="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
-          <a href="#" class="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-violet-600 to-fuchsia-600 px-7 py-3.5 text-sm font-semibold shadow-lg shadow-violet-600/30 transition hover:from-violet-500 hover:to-fuchsia-500 sm:w-auto">
-            <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"/></svg>
+        <!-- Mascota -->
+        <div class="group mx-auto mt-10 flex w-fit flex-col items-center">
+          <div class="relative h-32 w-36 transition duration-300 group-hover:-translate-y-2">
+            <!-- Antena -->
+            <div class="absolute left-1/2 -top-5 h-6 w-1 -translate-x-1/2 rounded-full bg-violet-300"></div>
+            <div class="absolute left-1/2 -top-8 h-4 w-4 -translate-x-1/2 rounded-full bg-amber-300 shadow-lg shadow-amber-300/60"></div>
+            <!-- Cuerpo -->
+            <div class="absolute inset-0 rounded-[48%_48%_42%_42%] bg-gradient-to-br from-violet-400 via-violet-500 to-fuchsia-500 shadow-2xl shadow-fuchsia-500/40 ring-4 ring-white/10"></div>
+            <!-- Brillo -->
+            <div class="absolute left-5 top-4 h-5 w-8 -rotate-12 rounded-full bg-white/25"></div>
+            <!-- Ojos -->
+            <div class="absolute inset-x-0 top-9 flex justify-center gap-4">
+              <div class="grid h-11 w-9 place-items-center rounded-full bg-white">
+                <div class="relative h-5 w-5 translate-y-1 rounded-full bg-slate-900">
+                  <span class="absolute right-0.5 top-0.5 h-1.5 w-1.5 rounded-full bg-white"></span>
+                </div>
+              </div>
+              <div class="grid h-11 w-9 place-items-center rounded-full bg-white">
+                <div class="relative h-5 w-5 translate-y-1 rounded-full bg-slate-900">
+                  <span class="absolute right-0.5 top-0.5 h-1.5 w-1.5 rounded-full bg-white"></span>
+                </div>
+              </div>
+            </div>
+            <!-- Mofletes -->
+            <div class="absolute left-4 top-[4.75rem] h-2.5 w-5 rounded-full bg-pink-300/70"></div>
+            <div class="absolute right-4 top-[4.75rem] h-2.5 w-5 rounded-full bg-pink-300/70"></div>
+            <!-- Boca -->
+            <div class="absolute left-1/2 top-[5.1rem] h-2.5 w-6 -translate-x-1/2 rounded-b-full bg-slate-900 transition-all duration-300 group-hover:h-4 group-hover:w-8"></div>
+            <!-- Brazos -->
+            <div class="absolute -left-3 top-16 h-8 w-4 rotate-[25deg] rounded-full bg-violet-500 transition duration-300 group-hover:-rotate-[35deg] group-hover:-translate-y-3"></div>
+            <div class="absolute -right-3 top-16 h-8 w-4 -rotate-[25deg] rounded-full bg-fuchsia-500"></div>
+          </div>
+          <!-- Sombra -->
+          <div class="mt-3 h-3 w-24 rounded-full bg-black/40 blur-sm transition duration-300 group-hover:w-20 group-hover:opacity-60"></div>
+        </div>
+
+        <div class="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
+          <a href="#" class="inline-flex w-full items-center justify-center gap-3 rounded-2xl bg-gradient-to-r from-violet-600 to-fuchsia-600 px-12 py-5 text-lg font-bold shadow-xl shadow-violet-600/40 ring-1 ring-white/20 transition hover:scale-105 hover:from-violet-500 hover:to-fuchsia-500 sm:w-auto">
+            <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"/></svg>
             Crear sala
           </a>
           <a href="#ticketzone" class="inline-flex w-full items-center justify-center gap-2 rounded-xl border border-white/15 bg-white/5 px-7 py-3.5 text-sm font-semibold backdrop-blur transition hover:bg-white/10 sm:w-auto">
