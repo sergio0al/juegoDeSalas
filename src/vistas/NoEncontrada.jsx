@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom"
+
 export function NoEncontrada(){
     return(
         <div id="no-encontrada" className="relative isolate flex min-h-screen flex-col bg-slate-50 font-sans text-slate-900 antialiased">
@@ -37,8 +39,8 @@ export function NoEncontrada(){
               <h1 className="mt-2 text-3xl font-black tracking-tight">Esta sala no existe</h1>
               <p className="mt-3 max-w-md text-slate-500">Puede que el enlace esté mal escrito o que el anfitrión haya cerrado la sala.</p>
               <div className="mt-8 flex flex-wrap justify-center gap-3">
-                <a href="#inicio" className="rounded-2xl bg-gradient-to-r from-violet-600 to-fuchsia-600 px-8 py-4 font-bold shadow-xl shadow-violet-600/40 ring-1 ring-white/20 transition hover:scale-105 text-white">Volver al inicio</a>
-                <a href="#buscar" className="rounded-2xl border border-slate-200 bg-white px-6 py-4 text-sm font-semibold transition hover:bg-slate-100">Buscar otra sala</a>
+                <Link to="/inicio" className="rounded-2xl bg-gradient-to-r from-violet-600 to-fuchsia-600 px-8 py-4 font-bold shadow-xl shadow-violet-600/40 ring-1 ring-white/20 transition hover:scale-105 text-white">Volver al inicio</Link>
+                <Link to="/buscar" className="rounded-2xl border border-slate-200 bg-white px-6 py-4 text-sm font-semibold transition hover:bg-slate-100">Buscar otra sala</Link>
               </div>
             </main>
         </div>
